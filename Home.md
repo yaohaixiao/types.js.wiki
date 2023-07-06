@@ -7,10 +7,10 @@
 其中原始值是是我们最常用的“数据”，JavaScript 有7个原始值：
 
 
-[Null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#null_type)
-[Undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#undefined_type)
-[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#boolean_type)
-[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#number_type)
-[BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type)
-[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type)
-[Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type)
+1. [Null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#null_type)
+2. [Undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#undefined_type)
+3. [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#boolean_type)
+4. [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#number_type)
+5. [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type)
+6. [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type)
+7. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type)
