@@ -98,6 +98,8 @@ const CompatibilityForms = [0xfe30, 0xfe4f]
 ## isChinese() 方法
 
 ```js
+import isString from './isString'
+
 /**
  * @method isChinese
  * @param {String} str - （必须）检测字符串
