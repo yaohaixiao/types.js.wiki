@@ -19,18 +19,18 @@
 ```js
 let value
 
-typeof value // -> undefined
-typeof false // -> boolean
-typeof 23 // -> number
-typeof BigInt(66) // -> bigint
-typeof 'JavaScript' // -> string
-typeof Symbol('prop') // -> symbol
+typeof value // -> 'undefined'
+typeof false // -> 'boolean'
+typeof 23 // -> 'number'
+typeof BigInt(66) // -> 'bigint'
+typeof 'JavaScript' // -> 'string'
+typeof Symbol('prop') // -> 'symbol'
 ```
 
 前面之所以说原始值基本都是可以用 typeof 来判断数据类型，是因为 null 是一个例外：
 
 ```js
-typeof null // -> object
+typeof null // -> 'object'
 ```
 
 null 是一个对象，是不是觉得很奇怪？
@@ -38,14 +38,13 @@ null 是一个对象，是不是觉得很奇怪？
 除原始值以外，JavaScript 中其它的值都应该是引用类型（对象）的值。typeof 关键对其它的值的判断几乎就没有什么做了，例如以下判断：
 
 ```js
-let value
-
-typeof [] // -> object
-typeof {} // -> object
-typeof function(){} // -> object
-typeof class {} // -> object
-typeof new Date() // -> object
-typeof new RegExp() // -> object
+typeof [] // -> 'object'
+typeof {} // -> 'object'
+typeof function(){} // -> 'object'
+typeof class {} // -> 'object'
+typeof new Date() // -> 'object'
+typeof new RegExp() // -> 'object'
+typeof new Error() // -> 'object'
 ```
 
 typeof 的结果都一样：'object'（对象），而作为开发者是希望知道这些“对象”具体是什么“对象”的。而 JavaScript 发展至今，一直保持着弱类型（weakly typed）语言的特性，也就一直没有提供准确的检测数据类型的内置方法。因此开发者就不得不自己编写校验数据类型的函数方法，Types.js 也是因为这个原因才出现的。
