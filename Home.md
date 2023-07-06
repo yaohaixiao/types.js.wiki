@@ -6,7 +6,6 @@
 
 其中原始值是是我们最常用的“数据”，JavaScript 有7个原始值：
 
-
 1. [Null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#null_type)
 2. [Undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#undefined_type)
 3. [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#boolean_type)
@@ -14,3 +13,39 @@
 5. [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type)
 6. [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type)
 7. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type)
+
+原始值基本都是可以使用 JavaScript 中提供的 typeof 关键字来判断数据类型的：
+
+```js
+let value
+
+typeof value // -> undefined
+typeof false // -> boolean
+typeof 23 // -> number
+typeof BigInt(66) // -> bigint
+typeof 'JavaScript' // -> string
+typeof Symbol('prop') // -> symbol
+```
+
+前面之所以说原始值基本都是可以用 typeof 来判断数据类型，是因为 null 是一个例外：
+
+```js
+typeof null // -> object
+```
+
+null 是一个对象，是不是觉得很奇怪？
+
+除原始值以外，JavaScript 中其它的值都应该是引用类型（对象）的值。typeof 关键对其它的值的判断几乎就没有什么做了，例如以下判断：
+
+```js
+let value
+
+typeof [] // -> object
+typeof {} // -> object
+typeof function(){} // -> object
+typeof class {} // -> object
+typeof new Date() // -> object
+typeof new RegExp() // -> object
+```
+
+typeof 的结果都一样：'object'（对象），而作为开发者是希望知道这些“对象”具体是什么“对象”的。而 JavaScript 发展至今，愣是没有提供准确的检测数据类型的内置方法。这一点是我很困惑的。因此开发者就不得不自己编写校验数据类型的函数方法，Types.js 也是因为这个原因才出现的。
