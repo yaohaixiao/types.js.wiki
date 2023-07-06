@@ -1,4 +1,4 @@
-根据 MDN 中《[JavaScript data types and data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)》将数据分为了以下几个大类：
+根据 MDN 的《[JavaScript data types and data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)》这篇文档介绍，JavaScript 将数据分为了以下几个大类：
 
 * [Primitive values（原始值）](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#primitive_values)
 * [Objects（对象）](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects)
