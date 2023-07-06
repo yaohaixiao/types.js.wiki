@@ -4,6 +4,8 @@
 * [Objects（对象）](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects)
 * [Type coercion（类型强制）](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#type_coercion)
 
+## Primitive values（原始值）
+
 其中原始值是是我们最常用的“数据”，JavaScript 有7个原始值：
 
 1. [Null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#null_type)
@@ -13,6 +15,8 @@
 5. [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type)
 6. [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type)
 7. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type)
+
+## 利用 typeof 关键字判断原始值
 
 原始值基本都是可以使用 JavaScript 中提供的 typeof 关键字来判断数据类型的：
 
@@ -35,7 +39,9 @@ typeof null // -> 'object'
 
 null 是一个对象，是不是觉得很奇怪？
 
-除原始值以外，JavaScript 中其它的值都应该是引用类型（对象）的值。typeof 关键对其它的值的判断几乎就没有什么做了，例如以下判断：
+## typeof 关键字对判断对象（引用类型）的值无能为力
+
+除原始值以外，JavaScript 中其它的值都应该是对象（引用类型）的值。typeof 关键对其它的值的判断几乎就没有什么做了，例如以下判断：
 
 ```js
 typeof [] // -> 'object'
