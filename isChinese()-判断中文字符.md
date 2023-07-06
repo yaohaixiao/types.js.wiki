@@ -13,7 +13,7 @@
 
 其中：
 
-[兼容象形文字符](https://en.wikipedia.org/wiki/CJK_Compatibility_Ideographs)：[0xf900, 0xfaff]和[兼容表意文字增补字符(https://en.wikipedia.org/wiki/CJK_Compatibility_Ideographs_Supplement)：[0x2f800, 0x2fa1f]，（根据个人判断）只是看上去像汉字，因此在 isChinese() 方法中也没有纳入到汉字字符。
+[兼容象形文字符](https://en.wikipedia.org/wiki/CJK_Compatibility_Ideographs)：[0xf900, 0xfaff]和[兼容表意文字增补字符](https://en.wikipedia.org/wiki/CJK_Compatibility_Ideographs_Supplement)：[0x2f800, 0x2fa1f]，（根据个人判断）只是看上去像汉字，因此在 isChinese() 方法中也没有纳入到汉字字符。
 
 ## isChinese() 方法
 
