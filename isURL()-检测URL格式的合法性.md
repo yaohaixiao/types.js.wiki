@@ -2,7 +2,7 @@ URL 是 Uniform Resource Locator 的缩写，即统一资源定位符。URL 就�
 
 ## URL 格式
 
-![image](http://www.yaohaixiao.com/wp-content/uploads/2021/05/absolute-uri-path.png])
+![URL 格式](http://www.yaohaixiao.com/wp-content/uploads/2021/05/absolute-uri-path.png])
 
 完整的 URL 信息包括以下几点：
 
